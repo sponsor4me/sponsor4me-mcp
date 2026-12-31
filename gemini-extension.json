@@ -1,0 +1,11 @@
+{
+  "name": "sponsor4me",
+  "version": "1.0.0",
+  "description": "Influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks.",
+  "mcpServers": {
+    "sponsor4me": {
+      "type": "http",
+      "url": "https://sponsor4me.app/api/mcp"
+    }
+  }
+}

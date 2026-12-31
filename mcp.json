@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sponsor4me": {
+      "type": "http",
+      "url": "https://sponsor4me.app/api/mcp"
+    }
+  }
+}
