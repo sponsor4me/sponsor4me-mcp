@@ -1,0 +1,14 @@
+{
+  "name": "sponsor4me",
+  "displayName": "Sponsor4Me",
+  "version": "1.0.0",
+  "description": "Influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks.",
+  "author": { "name": "Sponsor4Me", "email": "contact@sponsor4me.app" },
+  "homepage": "https://sponsor4me.app/mcp",
+  "repository": "https://github.com/sponsor4me/sponsor4me-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["influencer-marketing", "engagement-rate", "sponsorship", "creators", "mcp"],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
